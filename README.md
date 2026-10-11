@@ -50,7 +50,7 @@ An independent, device-specific port. Built on OpenWrt, Linux and mt76; not an o
 
 The model string exposed through the standard board-information path is:
 
-> **ZTE ZXHN H3601P — GitHub: wmemcmp | Telegram: @thereisnourflevel**
+> **ZTE ZXHN H3601P — GitHub: wmemcmp | Telegram: @wmemset**
 
 The display signature does not change the hardware compatibility identifier: `zte,zx279128s-h3601p`. Image metadata also recognizes `zte,h3601p-v9`. LuCI obtains model information through `ubus call system board`; the signed display name belongs in the device-tree `model`, not in the machine-compatible string.
 
@@ -1524,7 +1524,7 @@ The port relies on OpenWrt, Linux, mt76, mac80211, UBI/JFFS2 and LuCI. Preserve 
 
 Stock disassembly and scoped decompilation informed register layouts and behavior. An exported pseudocode function count is not a count of newly authored source, nor proof that every dependency was semantically audited. Raw stock dumps can also contain device identities and calibration data; publish the source and sanitized engineering evidence, not another user's device-specific secrets.
 
-**Repository:** [wmemcmp/h3601p](https://github.com/wmemcmp/h3601p). **Maintainer:** [wmemcmp](https://github.com/wmemcmp) · [@thereisnourflevel](https://t.me/thereisnourflevel).
+**Repository:** [wmemcmp/h3601p](https://github.com/wmemcmp/h3601p). **Maintainer:** [wmemcmp](https://github.com/wmemcmp) · [@wmemset](https://t.me/wmemset).
 
 <!-- BEGIN GENERATED APPENDICES -->
 
